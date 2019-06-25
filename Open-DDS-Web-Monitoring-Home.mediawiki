@@ -9,5 +9,5 @@ This is the home page wiki for the Open DDS Web monitoring project. This wiki wi
 * [[Kickoff Meeting]]
 
 == Design Notes ==
-* [[Preliminary Domain Model|Preliminary Domain Model]]
+* [[Preliminary Domain Model]]
 
