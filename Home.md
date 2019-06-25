@@ -1,1 +1,1 @@
-Welcome to the opendds-web-monitor wiki!
+[[HERE|Open DDS Web Monitoring Home]]
