@@ -30,7 +30,7 @@ Try to create a domain model in JSON so we can base a preiminary screen Ui with 
 * applications that are using DDS are publishers and subscribers
 
 === Domain Model Notes ===
-
+<pre>
 Topic
 	name, id, datatype
 	hasMany dataWriters
@@ -54,10 +54,10 @@ DataReader
 		- try in grails 3.3.10 and it works
 		- maybe we needed to create a service for this but i wont bother
 		- to make it render everything just change _object.gson to deep: true
-		- cant have the deep and the parent reference at the same time. So just have the topic -> writers and ifyou need writers write your own query to get that json
-
+		- cant have the deep and the parent reference at the same time. So just have the topic -> writers and if you need writers write your own query to get that json
+</pre>
 === Json output ===
-
+<pre>
 [
   {
     "id": 1,
@@ -110,3 +110,4 @@ DataReader
     "name": "gasPricePublisher"
   }
 ]
+</pre>
