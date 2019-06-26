@@ -1,6 +1,6 @@
 == Summary ==
 
-This is the home page wiki for the Open DDS Web monitoring project. This wiki will contain meeting notes, reference links, design pages, and necessary documentation for the project.
+This is the home page wiki for the OpenDDS Web monitoring project. This wiki will contain meeting notes, reference links, design pages, and necessary documentation for the project.
 
 == Requirements ==
 * Google Drive Link ''internal to the team''
